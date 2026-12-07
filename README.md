@@ -5,8 +5,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Learn+fast.+Break+it+down.+Ship+it.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=720&lines=Learn+fast.+Break+it+down.+Ship+it.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." alt="Learn fast. Break it down. Ship it." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Learn+fast.+Adapt+to+uncertainty.+Ship.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=720&lines=Learn+fast.+Adapt+to+uncertainty.+Ship.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." alt="Learn fast. Adapt to uncertainty. Ship." />
   </picture>
 </p>
 
@@ -52,7 +52,6 @@
 - **Learn what matters, fast.** I pick up a new stack or domain until I can reason about it with confidence.
 - **Start shipping.** I get a working first version running early, then improve it with real feedback.
 - **Amplify with AI.** I use AI to multiply my output, while I set the direction and make the judgment calls on what ships. Judgment is the metric I apply to every AI call.
-- **Post-train and serve models.** I post-train open-weight models with Unsloth on Kaggle's free T4 GPUs and serve them through Microsoft Foundry.
 
 This is how I have taken on requirements from multiple clients at Dhumi:
 
@@ -61,6 +60,7 @@ This is how I have taken on requirements from multiple clients at Dhumi:
 - **Data pipelines:** Pipelines that clean and normalize collected data before it is stored.
 - **CRMs and ERPs:** Integrations that connect AI features to the business systems teams already use.
 - **AI agents:** Agents on Microsoft Foundry and Amazon Bedrock, built with agent frameworks.
+- **Post-train and serve models:** I post-train open-weight models with Unsloth on Kaggle's free T4 GPUs and serve them through Microsoft Foundry.
 
 ## My philosophy for the AI era
 
@@ -75,6 +75,8 @@ This is how I have taken on requirements from multiple clients at Dhumi:
 
 > [!NOTE]
 > **On-premises AI is the future.** Today's AI wrappers sit on top of someone else's model. Eventually, each of them will fine-tune its own models on the customer data it already holds and run them on infrastructure it controls.
+>
+> **Rust is the future of that stack.** When models run on hardware you own, every millisecond and megabyte is your cost. Rust gives C and C++ level performance with memory safety, no garbage-collector pauses, and a single small binary to ship. Much of the AI stack already runs on it: Hugging Face's tokenizers and Candle, the mistral.rs inference engine, the Qdrant vector database, the Lance columnar format (which I have contributed to), and the Python tools AI engineers use every day, such as uv, Ruff, Polars and Pydantic. Outside AI, Rust is now a permanent part of the Linux kernel, and Google reports far fewer memory-safety bugs in Android's Rust code than in its C and C++.
 
 When that happens, three skills become core:
 
@@ -91,6 +93,8 @@ Also exploring computational drug discovery with open datasets.
 `Mar 2026 – Present` · Bengaluru, India
 
 I work directly with customers and build their web applications and AI web applications, with complete ownership of each system from the first problem map to production.
+
+**Clients:** Bright Data (developer partner), scrapers and data pipelines; Ezon, CRM automation; Ryder Mobility, web applications; Dhumi AI Hiring Platform, AI candidate scoring. Project details are in my resume: [Request my resume](mailto:collabwithhemantgenai@gmail.com?subject=Resume%20request&body=Hello%20Hemant!%0A%0APlease%20share%20your%20resume.%0A%0AThanks%2C).
 
 **How I deliver a project**
 
