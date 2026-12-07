@@ -94,7 +94,7 @@ Also exploring computational drug discovery with open datasets.
 
 I work directly with customers and build their web applications and AI web applications, with complete ownership of each system from the first problem map to production.
 
-**Clients:** Bright Data (developer partner), scrapers and data pipelines; Ezon, CRM automation; Ryder Mobility, web applications; Dhumi AI Hiring Platform, AI candidate scoring. Project details are in my resume: [Request my resume](mailto:collabwithhemantgenai@gmail.com?subject=Resume%20request&body=Hello%20Hemant!%0A%0APlease%20share%20your%20resume.%0A%0AThanks%2C).
+**Clients:** The clients I have worked with directly, and what I built for each of them, are listed in my resume. [Request my resume](mailto:collabwithhemantgenai@gmail.com?subject=Resume%20request&body=Hello%20Hemant!%0A%0APlease%20share%20your%20resume.%0A%0AThanks%2C)
 
 **How I deliver a project**
 
