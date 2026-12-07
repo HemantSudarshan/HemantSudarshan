@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hemantsudarshan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://hemant-sudarshan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/hemant-sudarshan-01633928a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
   <a href="https://github.com/HemantSudarshan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.kaggle.com/hemantsudarshan"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
@@ -217,7 +217,7 @@ Built during my B.Tech, between mid-2024 and late 2025.
 <p>
   <a href="mailto:collabwithhemantgenai@gmail.com"><img src="https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
   <a href="mailto:collabwithhemantgenai@gmail.com?subject=Resume%20request&amp;body=Hello%20Hemant!%0A%0APlease%20share%20your%20resume.%0A%0AThanks%2C"><img src="https://img.shields.io/badge/Resume-0E7490?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Request my resume" /></a>
-  <a href="https://hemantsudarshan.vercel.app/"><img src="https://img.shields.io/badge/See%20my%20portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="See my portfolio" /></a>
+  <a href="https://hemant-sudarshan.vercel.app/"><img src="https://img.shields.io/badge/See%20my%20portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="See my portfolio" /></a>
 </p>
 
 <!-- Footer -->
