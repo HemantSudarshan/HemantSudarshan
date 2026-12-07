@@ -33,3 +33,21 @@ Hemant_Sudarshan_ATS_Resume.txt
 
 # Resume folder (kept locally only)
 resume/
+
+# Never publish resumes or other private documents
+*.pdf
+*.docx
+
+# Website build output and local files (see Website/.gitignore for the full list)
+node_modules/
+.next/
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.claude/
+.playwright-mcp/
+AGENTS.md
+CLAUDE.md
