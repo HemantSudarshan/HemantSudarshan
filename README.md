@@ -5,8 +5,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Learn+fast.+Adapt+to+uncertainty.+Ship.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=720&lines=Learn+fast.+Adapt+to+uncertainty.+Ship.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." alt="Learn fast. Adapt to uncertainty. Ship." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Learn+quickly.+Adapt+to+uncertainty.+Ship+with+AI.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=720&lines=Learn+quickly.+Adapt+to+uncertainty.+Ship+with+AI.;AI+amplifies+my+work.+I+own+the+judgment.;Inference+%C2%B7+Harness+engineering+%C2%B7+Post-training;On-prem+AI+is+the+future." alt="Learn quickly. Adapt to uncertainty. Ship with AI." />
   </picture>
 </p>
 
@@ -138,7 +138,7 @@ Dhumi turned me into an engineer who takes full control of an application, with 
 - **FiftyOne:** Frame-label retrieval after cache misses on long videos. [#7053](https://github.com/voxel51/fiftyone/pull/7053)
 - **Xberg (formerly Kreuzberg):** Fixed migration guide regressions and refreshed Python demos. [#389](https://github.com/xberg-io/xberg/pull/389)
 
-[Browse all my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AHemantSudarshan)
+[Browse all my merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHemantSudarshan+-user%3AHemantSudarshan+-org%3ADhumitech&type=pullrequests)
 
 ## Tech stack
 
