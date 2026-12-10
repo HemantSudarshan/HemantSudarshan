@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Instrument_Sans, Inter, Inter_Tight } from "next/font/google";
-import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -60,7 +59,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </noscript>
       </head>
       <body className="min-h-svh bg-white text-ink antialiased">
-        <SmoothScroll />
         {children}
       </body>
     </html>

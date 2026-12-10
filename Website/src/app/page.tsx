@@ -1,3 +1,4 @@
+import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { Contact } from "@/components/site/Contact";
 import { Experience } from "@/components/site/Experience";
 import { Footer } from "@/components/site/Footer";
@@ -14,6 +15,9 @@ import { Work } from "@/components/site/Work";
 export default function Home() {
   return (
     <>
+      {/* Lives in the page, not the layout: the layout hydrates first, and SmoothScroll's
+          effect writes data-offscreen onto these sections, which must already be hydrated. */}
+      <SmoothScroll />
       <Nav />
       <main>
         <Hero />

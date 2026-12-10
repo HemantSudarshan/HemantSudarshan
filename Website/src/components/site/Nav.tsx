@@ -1,4 +1,4 @@
-import { resumeRequestHref } from "@/content/site";
+import { SOCIALS } from "@/components/site/SocialIcons";
 
 const EASE_EXPO = "cubic-bezier(0.22, 1, 0.36, 1)";
 
@@ -69,27 +69,22 @@ export function Nav() {
           ))}
         </ul>
 
-        <a
-          href={resumeRequestHref}
-          className="group inline-flex h-11 shrink-0 items-center gap-2 rounded-full bg-moss px-4 text-[15px] font-semibold text-white transition-[background-color,scale] duration-200 hover:bg-moss-deep active:scale-[0.98] sm:h-12 sm:px-5 sm:text-[17px]"
-        >
-          Request resume
-          <svg
-            viewBox="0 0 16 16"
-            className="size-3.5 transition-transform duration-300 ease-out-expo group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            aria-hidden="true"
-            focusable="false"
-          >
-            <path
-              d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </a>
+        <ul className="flex shrink-0 items-center gap-1.5">
+          {SOCIALS.map(({ label, href, Icon }) => (
+            <li key={label}>
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${label} (opens in a new tab)`}
+                title={label}
+                className="grid size-11 place-items-center rounded-full bg-moss text-white transition-[background-color,scale] duration-200 hover:bg-moss-deep active:scale-[0.96] sm:size-12"
+              >
+                <Icon className="size-[19px] sm:size-5" />
+              </a>
+            </li>
+          ))}
+        </ul>
       </nav>
     </header>
   );

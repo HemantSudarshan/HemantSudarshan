@@ -3,7 +3,8 @@
 import Image from "next/image";
 import { useRef, type CSSProperties } from "react";
 import { Fireflies } from "@/components/art/Fireflies";
-import { profile, resumeRequestHref } from "@/content/site";
+import { SOCIALS } from "@/components/site/SocialIcons";
+import { profile } from "@/content/site";
 import { useInView, useScrollProgress } from "@/lib/motion";
 
 const LEAD =
@@ -105,12 +106,22 @@ export function Contact() {
               Email me
               <ArrowIcon />
             </a>
-            <a
-              href={resumeRequestHref}
-              className="inline-flex h-14 items-center justify-center rounded-full border border-hairline bg-white px-7 text-[16px] font-semibold text-ink transition-[background-color,transform] duration-200 hover:bg-mist active:scale-[0.98]"
-            >
-              Request resume
-            </a>
+            <ul className="flex items-center justify-center gap-3">
+              {SOCIALS.map(({ label, href, Icon }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${label} (opens in a new tab)`}
+                    title={label}
+                    className="grid size-14 place-items-center rounded-full border border-hairline bg-white text-ink transition-[background-color,transform] duration-200 hover:bg-mist active:scale-[0.96]"
+                  >
+                    <Icon className="size-[22px]" />
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
           <p
             className="anim-child mt-7 flex flex-col items-center gap-1 text-[14px] text-muted sm:flex-row sm:justify-center sm:gap-0"

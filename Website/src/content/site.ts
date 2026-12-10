@@ -2,10 +2,6 @@
 
 const EMAIL = "collabwithhemantgenai@gmail.com";
 
-export const resumeRequestHref =
-  `mailto:${EMAIL}?subject=${encodeURIComponent("Resume request")}` +
-  `&body=${encodeURIComponent("Hello Hemant!\n\nPlease share your resume.\n\nThanks,")}`;
-
 export const profile = {
   name: "Hemant Sudarshan",
   role: "Applied AI Engineer",

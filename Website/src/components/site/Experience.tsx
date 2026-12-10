@@ -1,6 +1,6 @@
 "use client";
 
-import { experience, profile, resumeRequestHref } from "@/content/site";
+import { experience, profile } from "@/content/site";
 import { useInView, type RevealState } from "@/lib/motion";
 
 const DELIVERY_STEPS = [
@@ -20,14 +20,6 @@ function rise(state: RevealState) {
   return "";
 }
 const stagger = (state: RevealState, i: number) => (state === "play" ? { transitionDelay: `${i * 90}ms` } : undefined);
-
-function ArrowUpRight({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-      <path d="M3.5 8.5l5-5M4.5 3.5h4v4" />
-    </svg>
-  );
-}
 
 /** Experience rows plus the seven-step delivery process, Swiss-minimal on white. */
 export function Experience() {
@@ -89,16 +81,6 @@ export function Experience() {
                     <p className="mt-6 max-w-[60ch] border-l-2 border-meadow pl-4 text-[15px] leading-[1.65] text-ink-soft">
                       {job.clientsNote}
                     </p>
-                  )}
-
-                  {isCurrent && (
-                    <a
-                      href={resumeRequestHref}
-                      className="group label-chrome mt-6 inline-flex items-center gap-2.5 border-b border-ink pb-1.5 text-ink transition-opacity duration-500 hover:opacity-70"
-                    >
-                      Request my resume
-                      <ArrowUpRight className="size-3 transition-transform duration-500 ease-out-quart group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                    </a>
                   )}
                 </div>
               </li>
